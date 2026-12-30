@@ -1,0 +1,56 @@
+{
+  "variantId": "fpa_rampart_Combat",
+  "hullId": "fpa_rampart",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 34,
+  "fluxVents": 50,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "magazines"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "autopulse",
+        "WS 002": "autopulse"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "multineedler",
+        "WS 004": "multineedler"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 005": "sabot",
+        "WS 006": "sabot"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 007": "pdburst",
+        "WS 008": "pdburst",
+        "WS 009": "pdburst",
+        "WS 010": "pdburst",
+        "WS 011": "pdburst",
+        "WS 012": "pdburst",
+        "WS 013": "pdburst"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

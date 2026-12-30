@@ -1,0 +1,240 @@
+{
+  "hullName": "Breakwater",
+  "hullId": "fpa_breakwater",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/ships/farpoint/fpa_breakwater.png",
+  "style": "HIGH_TECH",
+  "height": 352,
+  "width": 288,
+  "center": [144, 176],
+  "collisionRadius": 195,
+  "shieldCenter": [-4.2, 0],
+  "shieldRadius": 199,
+  "viewOffset": 0,
+  "builtInMods": [
+    "turretgyros",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 0,
+      "locations": [129.6, 0]
+    },
+    {
+      "id": "WS 002",
+      "size": "LARGE",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 40,
+      "locations": [82, 70.2]
+    },
+    {
+      "id": "WS 003",
+      "size": "LARGE",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -40,
+      "locations": [82, -70.5]
+    },
+    {
+      "id": "WS 004",
+      "size": "MEDIUM",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": 90,
+      "locations": [18.9, 61]
+    },
+    {
+      "id": "WS 005",
+      "size": "MEDIUM",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": -90,
+      "locations": [19, -61.5]
+    },
+    {
+      "id": "WS 006",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 55,
+      "locations": [-29, 61]
+    },
+    {
+      "id": "WS 007",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": -55,
+      "locations": [-29, -61.6]
+    },
+    {
+      "id": "WS 008",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": 10,
+      "locations": [126.8, 93.4]
+    },
+    {
+      "id": "WS 009",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": 65,
+      "locations": [68.8, 126.3]
+    },
+    {
+      "id": "WS 010",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": -60,
+      "locations": [68.8, -126.3]
+    },
+    {
+      "id": "WS 011",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": 105,
+      "locations": [-69.9, 106.2]
+    },
+    {
+      "id": "WS 012",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": -105,
+      "locations": [-69.8, -106.4]
+    },
+    {
+      "id": "WS 013",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": 155,
+      "locations": [-123.5, 101.5]
+    },
+    {
+      "id": "WS 014",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": -155,
+      "locations": [-123.6, -102.4]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-160.7, 85.3],
+      "length": 58.7,
+      "width": 20.3,
+      "angle": 180,
+      "contrailSize": 20.3,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-160.7, 50.8],
+      "length": 58.7,
+      "width": 20.3,
+      "angle": 180,
+      "contrailSize": 20.3,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-160.7, 16.3],
+      "length": 58.7,
+      "width": 20.3,
+      "angle": 180,
+      "contrailSize": 20.3,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-160.7, -18],
+      "length": 58.7,
+      "width": 20.3,
+      "angle": 180,
+      "contrailSize": 20.3,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-160.7, -52],
+      "length": 58.7,
+      "width": 20.3,
+      "angle": 180,
+      "contrailSize": 20.3,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-160.7, -86],
+      "length": 58.7,
+      "width": 20.3,
+      "angle": 180,
+      "contrailSize": 20.3,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    -164.8, 96.5,
+    -156.4, 100,
+    -124.3, 124.4,
+    -99.9, 129.3,
+    -66.3, 126.5,
+    -34.2, 95.8,
+    -19.6, 81.8,
+    0.7, 81.8,
+    13.3, 98.6,
+    41.2, 122.3,
+    55.2, 137.7,
+    70.5, 138.4,
+    110.3, 120.2,
+    110.3, 113.9,
+    118.7, 107,
+    129.9, 107,
+    138.3, 100,
+    138.3, 83.2,
+    151.6, 68.5,
+    159.2, 30.1,
+    164.8, 16.8,
+    164.8, -16.8,
+    159.2, -30.1,
+    151.6, -68.5,
+    138.3, -83.2,
+    138.3, -100,
+    129.9, -107,
+    118.7, -107,
+    110.3, -113.9,
+    110.3, -120.2,
+    70.5, -138.4,
+    55.2, -137.7,
+    41.2, -122.3,
+    13.3, -98.6,
+    0.7, -81.8,
+    -19.6, -81.8,
+    -34.2, -95.8,
+    -66.3, -126.5,
+    -99.9, -129.3,
+    -124.3, -124.4,
+    -156.4, -100,
+    -164.8, -96.5
+  ]
+}

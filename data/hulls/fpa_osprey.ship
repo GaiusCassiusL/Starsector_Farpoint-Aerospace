@@ -1,0 +1,142 @@
+{
+  "hullName": "Osprey",
+  "hullId": "fpa_osprey",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/ships/farpoint/fpa_osprey.png",
+  "style": "HIGH_TECH",
+  "height": 262,
+  "width": 158,
+  "center": [79, 126],
+  "collisionRadius": 131,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 135,
+  "viewOffset": 0,
+  "builtInMods": [
+    "armoredweapons",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 150,
+      "angle": 0,
+      "locations": [104.9, 0.4]
+    },
+    {
+      "id": "WS 002",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 190,
+      "angle": 25,
+      "locations": [82, 38.6]
+    },
+    {
+      "id": "WS 003",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 190,
+      "angle": -25,
+      "locations": [82, -38]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 290,
+      "angle": 115,
+      "locations": [-13.9, 50.7]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 290,
+      "angle": -115,
+      "locations": [-14.1, -49.9]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-112.5, 44.5],
+      "length": 54,
+      "width": 15,
+      "angle": 180,
+      "contrailSize": 15,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-112.5, 20.5],
+      "length": 54,
+      "width": 15,
+      "angle": 180,
+      "contrailSize": 15,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-112.5, -20.5],
+      "length": 54,
+      "width": 15,
+      "angle": 180,
+      "contrailSize": 15,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-112.5, -44],
+      "length": 54,
+      "width": 15,
+      "angle": 180,
+      "contrailSize": 15,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    128, 7,
+    128, -7,
+    111, -19,
+    63, -20,
+    61, -25,
+    66, -28,
+    97, -30,
+    100, -38,
+    94, -43,
+    65, -53,
+    24, -49,
+    -9, -59,
+    -26, -58,
+    -35, -50,
+    -48, -50,
+    -53, -60,
+    -90, -63,
+    -117, -50,
+    -117, -15,
+    -98, -6,
+    -98, 6,
+    -117, 16,
+    -117, 50,
+    -90, 64,
+    -53, 61,
+    -48, 51,
+    -35, 51,
+    -24, 60,
+    -8, 60,
+    6, 55,
+    29, 60,
+    42, 50,
+    64, 54,
+    93, 44,
+    100, 39,
+    99, 32,
+    92, 28,
+    65, 28,
+    60, 24,
+    62, 20,
+    111, 19
+  ]
+}

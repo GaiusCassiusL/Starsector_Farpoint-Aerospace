@@ -1,0 +1,3 @@
+name,id,flux/second,f/s (base rate),f/s (base cap),flux/use,f/u (base rate),f/u (base cap),cr/u,max uses,regen,charge up,active,down,cooldown,toggle,noDissipation,noHardDissipation,hardFlux,noFiring,noTurning,noStrafing,noAccel,noShield,noVent,isPhaseCloak,tags,icon
+Survey Burst,fpa_survey_burst,,,,,,,,,,0.5,4,0.5,10,FALSE,,,,,,,,,,,movement,graphics/icons/shipsystems/farpoint/fpa_survey_burst.png
+Maintenance Field,fpa_maintenance_field,,,,,,,,,,0.5,4,0.5,14,FALSE,,,,,,,,,,,defensive,graphics/icons/shipsystems/farpoint/fpa_maintenance_field.png

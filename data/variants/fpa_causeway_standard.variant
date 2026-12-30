@@ -1,0 +1,27 @@
+{
+  "variantId": "fpa_causeway_standard",
+  "hullId": "fpa_causeway",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 8,
+  "fluxVents": 8,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "expanded_cargo_holds"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "lrpdlaser",
+        "WS 002": "lrpdlaser",
+        "WS 003": "lrpdlaser",
+        "WS 004": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": ["fpa_swift_wing"]
+}

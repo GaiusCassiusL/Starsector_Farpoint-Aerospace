@@ -1,0 +1,89 @@
+{
+  "hullName": "Relay",
+  "hullId": "fpa_relay",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/farpoint/fpa_relay.png",
+  "style": "HIGH_TECH",
+  "height": 126,
+  "width": 48,
+  "center": [29, 51],
+  "collisionRadius": 73,
+  "shieldCenter": [12, 5],
+  "shieldRadius": 65,
+  "viewOffset": 0,
+  "builtInMods": [
+    "civgrade",
+    "insulatedengine",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 320,
+      "angle": 10,
+      "locations": [26.7, -2.8]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 15,
+      "angle": -90,
+      "locations": [9, -9, -2, -9, -13, -9, -24, -9]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-44.8, 9.7],
+      "length": 36,
+      "width": 11.6,
+      "angle": 180,
+      "contrailSize": 11.6,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-44, -6.1],
+      "length": 26,
+      "width": 6.8,
+      "angle": 180,
+      "contrailSize": 6.8,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    71, -7,
+    71, -10,
+    46, -14,
+    4, -15,
+    -4, -13,
+    -10, -16,
+    -20, -14,
+    -31, -16,
+    -46, -9,
+    -46, -3,
+    -41, -1,
+    -41, 2,
+    -47, 4,
+    -47, 14,
+    -32, 22,
+    -26, 22,
+    -23, 19,
+    -22, 10,
+    -17, 5,
+    -9, 4,
+    -19, 10,
+    -20, 18,
+    -15, 25,
+    18, 25,
+    22, 21,
+    23, 13,
+    19, 7,
+    13, 6,
+    13, 4,
+    26, 4
+  ]
+}

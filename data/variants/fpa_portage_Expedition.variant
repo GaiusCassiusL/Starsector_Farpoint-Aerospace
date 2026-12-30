@@ -1,0 +1,45 @@
+{
+  "variantId": "fpa_portage_Expedition",
+  "hullId": "fpa_portage",
+  "displayName": "Expedition",
+  "goalVariant": true,
+  "fluxCapacitors": 28,
+  "fluxVents": 26,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "expanded_cargo_holds",
+    "efficiency_overhaul"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "pdlaser",
+        "WS 002": "pdlaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "flak",
+        "WS 004": "flak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "lrpdlaser",
+        "WS 006": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "fpa_swift_wing",
+    "fpa_swift_wing"
+  ]
+}

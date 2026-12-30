@@ -1,0 +1,61 @@
+{
+  "variantId": "fpa_breakwater_standard",
+  "hullId": "fpa_breakwater",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 49,
+  "fluxVents": 50,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "targetingunit"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "tachyonlance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "mark9",
+        "WS 003": "mark9"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 006": "harpoonpod",
+        "WS 007": "harpoonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "flak",
+        "WS 005": "flak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 008": "pdburst",
+        "WS 009": "pdburst",
+        "WS 010": "pdburst",
+        "WS 011": "lrpdlaser",
+        "WS 012": "lrpdlaser",
+        "WS 013": "lrpdlaser",
+        "WS 014": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

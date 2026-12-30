@@ -1,0 +1,138 @@
+{
+  "hullName": "Rift",
+  "hullId": "fpa_rift",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/ships/farpoint/fpa_rift.png",
+  "style": "HIGH_TECH",
+  "height": 276,
+  "width": 146,
+  "center": [73, 135],
+  "collisionRadius": 137,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 141,
+  "viewOffset": 0,
+  "builtInMods": [
+    "insulatedengine",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 16,
+      "angle": 0,
+      "locations": [117.5, 9]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 16,
+      "angle": 0,
+      "locations": [117.5, -8]
+    },
+    {
+      "id": "WS 003",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 15,
+      "locations": [-35, 28.1]
+    },
+    {
+      "id": "WS 004",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -15,
+      "locations": [-35, -27.1]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 160,
+      "locations": [-54, 28]
+    },
+    {
+      "id": "WS 006",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": -160,
+      "locations": [-54, -27]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-125, 36],
+      "length": 42,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 10,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-125, 21],
+      "length": 42,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 10,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-125, -20],
+      "length": 42,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 10,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-125, -35],
+      "length": 42,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 10,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    127, 21,
+    127, -20,
+    116, -30,
+    53, -31,
+    43, -27,
+    29, -40,
+    3, -40,
+    2, -45,
+    -28, -42,
+    -108, -46,
+    -128, -38,
+    -128, -16,
+    -110, -9,
+    -29, -10,
+    -13, -8,
+    -13, 9,
+    -29, 11,
+    -110, 10,
+    -128, 17,
+    -128, 40,
+    -108, 47,
+    -28, 43,
+    2, 46,
+    3, 41,
+    29, 41,
+    43, 28,
+    53, 32,
+    116, 31
+  ]
+}

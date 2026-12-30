@@ -1,0 +1,40 @@
+{
+  "variantId": "fpa_foundry_Expedition",
+  "hullId": "fpa_foundry",
+  "displayName": "Expedition",
+  "goalVariant": true,
+  "fluxCapacitors": 12,
+  "fluxVents": 10,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "expanded_cargo_holds",
+    "efficiency_overhaul"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "lrpdlaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "flak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "lrpdlaser",
+        "WS 004": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": ["fpa_swift_wing"]
+}

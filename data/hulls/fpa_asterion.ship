@@ -1,0 +1,195 @@
+{
+  "hullName": "Asterion",
+  "hullId": "fpa_asterion",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/ships/farpoint/fpa_asterion.png",
+  "style": "HIGH_TECH",
+  "height": 284,
+  "width": 162,
+  "center": [81, 140],
+  "collisionRadius": 139,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 143,
+  "viewOffset": 0,
+  "builtInMods": [
+    "armoredweapons",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "MEDIUM",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 190,
+      "angle": 12,
+      "locations": [101.1, 29.2]
+    },
+    {
+      "id": "WS 002",
+      "size": "MEDIUM",
+      "type": "BALLISTIC",
+      "mount": "TURRET",
+      "arc": 190,
+      "angle": -12,
+      "locations": [101, -29.2]
+    },
+    {
+      "id": "WS 003",
+      "size": "MEDIUM",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 20,
+      "locations": [29.4, 29]
+    },
+    {
+      "id": "WS 004",
+      "size": "MEDIUM",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -20,
+      "locations": [29.3, -29]
+    },
+    {
+      "id": "WS 005",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 55,
+      "locations": [-31, 43.7]
+    },
+    {
+      "id": "WS 006",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": -55,
+      "locations": [-31, -43.7]
+    },
+    {
+      "id": "WS 007",
+      "size": "MEDIUM",
+      "type": "MISSILE",
+      "mount": "TURRET",
+      "arc": 220,
+      "angle": 65,
+      "locations": [-45.4, 59.8]
+    },
+    {
+      "id": "WS 008",
+      "size": "MEDIUM",
+      "type": "MISSILE",
+      "mount": "TURRET",
+      "arc": 220,
+      "angle": -65,
+      "locations": [-45.5, -59.8]
+    },
+    {
+      "id": "WS 009",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 280,
+      "angle": 90,
+      "locations": [-71, 54.5]
+    },
+    {
+      "id": "WS 010",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 280,
+      "angle": -90,
+      "locations": [-71.1, -54.5]
+    },
+    {
+      "id": "WS 011",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 255,
+      "angle": 150,
+      "locations": [-105.6, 44.1]
+    },
+    {
+      "id": "WS 012",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 255,
+      "angle": -150,
+      "locations": [-105.6, -44.5]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-130, 31.4],
+      "length": 49,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-130, 10.6],
+      "length": 49,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-130, -10.6],
+      "length": 49,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-130, -31.5],
+      "length": 49,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    131, 26,
+    131, 14,
+    118, 10,
+    6, 10,
+    6, -10,
+    118, -10,
+    131, -14,
+    131, -27,
+    113, -45,
+    97, -52,
+    65, -48,
+    58, -54,
+    5, -54,
+    -6, -49,
+    -15, -66,
+    -29, -67,
+    -46, -78,
+    -87, -57,
+    -107, -54,
+    -133, -37,
+    -133, 38,
+    -107, 55,
+    -87, 57,
+    -46, 78,
+    -27, 67,
+    -7, 49,
+    5, 54,
+    59, 54,
+    65, 48,
+    97, 52,
+    114, 45
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "variantId": "fpa_relay_standard",
+  "hullId": "fpa_relay",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 5,
+  "fluxVents": 4,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "expanded_cargo_holds"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": ["fpa_swift_wing"]
+}

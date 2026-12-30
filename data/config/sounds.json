@@ -1,0 +1,16 @@
+{
+  "fpa_system_repair": [
+    {
+      "file": "sounds/farpoint/system_repair.ogg",
+      "pitch": 1.0,
+      "volume": 0.7
+    }
+  ],
+  "fpa_system_survey": [
+    {
+      "file": "sounds/farpoint/system_survey.ogg",
+      "pitch": 1.0,
+      "volume": 0.7
+    }
+  ]
+}

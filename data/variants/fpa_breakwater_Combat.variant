@@ -1,0 +1,61 @@
+{
+  "variantId": "fpa_breakwater_Combat",
+  "hullId": "fpa_breakwater",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 28,
+  "fluxVents": 50,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "hardenedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "plasma"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "mark9",
+        "WS 003": "mark9"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 006": "sabotpod",
+        "WS 007": "sabotpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "dualflak",
+        "WS 005": "dualflak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 008": "pdburst",
+        "WS 009": "pdburst",
+        "WS 010": "pdburst",
+        "WS 011": "pdburst",
+        "WS 012": "pdburst",
+        "WS 013": "pdburst",
+        "WS 014": "pdburst"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

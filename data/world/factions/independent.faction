@@ -1,0 +1,74 @@
+{
+  "hullFrequency": {
+    "hulls": {
+      "fpa_meridian": 0.045,
+      "fpa_breakwater": 0.002,
+      "fpa_caliper": 0.09,
+      "fpa_capstan": 0.055,
+      "fpa_causeway": 0.065,
+      "fpa_asterion": 0.018,
+      "fpa_osprey": 0.012,
+      "fpa_pinion": 0.008,
+      "fpa_rift": 0.004,
+      "fpa_cobalt": 0.014,
+      "fpa_rampart": 0.001,
+      "fpa_relay": 0.08,
+      "fpa_dewpoint": 0.055,
+      "fpa_hearth": 0.045,
+      "fpa_cradle": 0.025,
+      "fpa_foundry": 0.006,
+      "fpa_headwater": 0.005,
+      "fpa_portage": 0.003
+    }
+  },
+  "shipsWhenImporting": {
+    "hulls": [
+      "fpa_meridian",
+      "fpa_breakwater",
+      "fpa_caliper",
+      "fpa_capstan",
+      "fpa_causeway",
+      "fpa_asterion",
+      "fpa_osprey",
+      "fpa_pinion",
+      "fpa_rift",
+      "fpa_cobalt",
+      "fpa_rampart",
+      "fpa_relay",
+      "fpa_dewpoint",
+      "fpa_hearth",
+      "fpa_cradle",
+      "fpa_foundry",
+      "fpa_headwater",
+      "fpa_portage"
+    ]
+  },
+  "knownShips": {
+    "hulls": [
+      "fpa_meridian",
+      "fpa_breakwater",
+      "fpa_caliper",
+      "fpa_capstan",
+      "fpa_causeway",
+      "fpa_asterion",
+      "fpa_osprey",
+      "fpa_pinion",
+      "fpa_rift",
+      "fpa_cobalt",
+      "fpa_rampart",
+      "fpa_relay",
+      "fpa_dewpoint",
+      "fpa_hearth",
+      "fpa_cradle",
+      "fpa_foundry",
+      "fpa_headwater",
+      "fpa_portage"
+    ]
+  },
+  "knownFighters": {
+    "fighters": [
+      "fpa_swift_wing",
+      "fpa_petrel_wing"
+    ]
+  }
+}

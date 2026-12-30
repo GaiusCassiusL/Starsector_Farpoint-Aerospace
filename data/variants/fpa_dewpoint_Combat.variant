@@ -1,0 +1,25 @@
+{
+  "variantId": "fpa_dewpoint_Combat",
+  "hullId": "fpa_dewpoint",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 3,
+  "fluxVents": 3,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "hardenedshieldemitter",
+    "militarized_subsystems"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "pdburst"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": ["fpa_swift_wing"]
+}

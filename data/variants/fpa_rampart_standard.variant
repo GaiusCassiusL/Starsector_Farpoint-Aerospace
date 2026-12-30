@@ -1,0 +1,62 @@
+{
+  "variantId": "fpa_rampart_standard",
+  "hullId": "fpa_rampart",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 38,
+  "fluxVents": 50,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "stabilizedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "tachyonlance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "gauss",
+        "WS 004": "gauss"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 005": "harpoon",
+        "WS 006": "harpoon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 007": "pdburst",
+        "WS 008": "pdburst",
+        "WS 009": "pdburst",
+        "WS 010": "lrpdlaser",
+        "WS 011": "lrpdlaser",
+        "WS 012": "lrpdlaser",
+        "WS 013": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

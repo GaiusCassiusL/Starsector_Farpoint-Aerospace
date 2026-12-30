@@ -1,0 +1,8 @@
+{
+  "id": "fpa_survey_burst",
+  "type": "STAT_MOD",
+  "aiType": "CUSTOM",
+  "statsScript": "data.shipsystems.scripts.FPASurveyBurstStats",
+  "useSound": "fpa_system_survey",
+  "aiScript": "data.shipsystems.ai.FPASurveyBurstAI"
+}

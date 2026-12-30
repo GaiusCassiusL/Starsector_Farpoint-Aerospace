@@ -1,0 +1,35 @@
+{
+  "variantId": "fpa_headwater_standard",
+  "hullId": "fpa_headwater",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 27,
+  "fluxVents": 26,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "auxiliary_fuel_tanks"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "flak",
+        "WS 002": "flak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "lrpdlaser",
+        "WS 004": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "fpa_swift_wing"
+  ]
+}

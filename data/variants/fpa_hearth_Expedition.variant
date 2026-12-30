@@ -1,0 +1,26 @@
+{
+  "variantId": "fpa_hearth_Expedition",
+  "hullId": "fpa_hearth",
+  "displayName": "Expedition",
+  "goalVariant": true,
+  "fluxCapacitors": 7,
+  "fluxVents": 5,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "additional_berthing",
+    "efficiency_overhaul"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "vulcan",
+        "WS 002": "vulcan"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": ["fpa_swift_wing"]
+}

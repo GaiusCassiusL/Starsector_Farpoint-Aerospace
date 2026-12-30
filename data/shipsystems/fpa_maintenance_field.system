@@ -1,0 +1,8 @@
+{
+  "id": "fpa_maintenance_field",
+  "type": "STAT_MOD",
+  "aiType": "CUSTOM",
+  "statsScript": "data.shipsystems.scripts.FPAMaintenanceFieldStats",
+  "useSound": "fpa_system_repair",
+  "aiScript": "data.shipsystems.ai.FPAMaintenanceFieldAI"
+}

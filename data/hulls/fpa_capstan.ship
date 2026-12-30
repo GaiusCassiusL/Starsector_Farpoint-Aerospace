@@ -1,0 +1,116 @@
+{
+  "hullName": "Capstan",
+  "hullId": "fpa_capstan",
+  "hullSize": "DESTROYER",
+  "spriteName": "graphics/ships/farpoint/fpa_capstan.png",
+  "style": "HIGH_TECH",
+  "height": 206,
+  "width": 94,
+  "center": [47, 98],
+  "collisionRadius": 105,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 109,
+  "viewOffset": 0,
+  "builtInMods": [
+    "civgrade",
+    "repair_gantry",
+    "drive_field_stabilizer",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 250,
+      "angle": 40,
+      "locations": [8.7, 25]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 250,
+      "angle": -40,
+      "locations": [8.6, -26.1]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": 123,
+      "locations": [-50.9, 25.8]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": -123,
+      "locations": [-51, -26.3]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 10,
+      "angle": 0,
+      "locations": [6, 11, 6, 4, 6, -4, 6, -11]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-89.5, 16],
+      "length": 43,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-89.5, -16],
+      "length": 43,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    104, 2,
+    104, -8,
+    96, -13,
+    92, 1,
+    76, 17,
+    51, 25,
+    33, 18,
+    23, 7,
+    23, -7,
+    35, -19,
+    53, -25,
+    62, -23,
+    60, -35,
+    43, -44,
+    20, -36,
+    -53, -39,
+    -74, -27,
+    -92, -23,
+    -92, -9,
+    -81, -4,
+    -81, 4,
+    -92, 10,
+    -92, 23,
+    -75, 28,
+    -53, 36,
+    17, 33,
+    42, 44,
+    57, 41,
+    85, 26
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "variantId": "fpa_cobalt_Combat",
+  "hullId": "fpa_cobalt",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 20,
+  "fluxVents": 30,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "hardenedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "phasebeam",
+        "WS 002": "phasebeam"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "irpulse",
+        "WS 004": "irpulse"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "pdburst",
+        "WS 006": "pdburst"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}
