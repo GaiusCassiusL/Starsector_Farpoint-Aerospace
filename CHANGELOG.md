@@ -1,5 +1,11 @@
 # Farpoint Aerospace Changelog
 
+## 0.21.28 — Redoubt orbital defenses
+
+- Added a colony construction option for the Redoubt Orbital Station and upgrades to Battlestation and Star Fortress.
+- Added three separately destructible, shielded gun platforms per station and three flight galleries on each upper tier. The Battlestation fields three Farpoint wings and the Star Fortress fields six.
+- Matched construction and upkeep settings to the vanilla high-tech station tiers. Existing mobile ships and fighter wings are unchanged.
+
 ## 0.21.27 — Light attack cruisers
 
 - Added Osprey, Pinion, Rift, and Cobalt with 22 refittable energy mounts and 18 engine locations across four cruiser hulls.

@@ -1,0 +1,111 @@
+{
+  "hullName": "Redoubt III",
+  "hullId": "fpa_redoubt_3",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/ships/farpoint/stations/fpa_redoubt_3.png",
+  "style": "HIGH_TECH",
+  "height": 426,
+  "width": 432,
+  "center": [216, 213],
+  "collisionRadius": 461,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 461,
+  "viewOffset": 0,
+  "builtInMods": [
+    "vastbulk",
+    "axialrotation",
+    "supercomputer",
+    "shared_flux_sink"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 000",
+      "type": "STATION_MODULE",
+      "size": "LARGE",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": 0,
+      "locations": [290, -1]
+    },
+    {
+      "id": "WS 001",
+      "type": "STATION_MODULE",
+      "size": "LARGE",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": 90,
+      "locations": [-152, 254]
+    },
+    {
+      "id": "WS 002",
+      "type": "STATION_MODULE",
+      "size": "LARGE",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": -90,
+      "locations": [-152, -254]
+    },
+    {
+      "id": "WS 003",
+      "type": "STATION_MODULE",
+      "size": "MEDIUM",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": 90,
+      "locations": [138, 256]
+    },
+    {
+      "id": "WS 004",
+      "type": "STATION_MODULE",
+      "size": "MEDIUM",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": -90,
+      "locations": [149, -258]
+    },
+    {
+      "id": "WS 005",
+      "type": "STATION_MODULE",
+      "size": "MEDIUM",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": 180,
+      "locations": [-276, 12]
+    }
+  ],
+  "engineSlots": [],
+  "bounds": [
+    147, 135,
+    147, -135,
+    136, -130,
+    52, -167,
+    38, -209,
+    28, -198,
+    21, -199,
+    16, -208,
+    -1, -173,
+    -137, -107,
+    -167, -86,
+    -206, -109,
+    -199, -100,
+    -180, -93,
+    -167, -76,
+    -169, -67,
+    -159, -43,
+    -159, 43,
+    -169, 67,
+    -167, 76,
+    -180, 93,
+    -198, 99,
+    -207, 110,
+    -167, 86,
+    -137, 107,
+    -1, 173,
+    16, 208,
+    18, 202,
+    27, 197,
+    38, 209,
+    52, 167,
+    136, 130
+  ]
+}

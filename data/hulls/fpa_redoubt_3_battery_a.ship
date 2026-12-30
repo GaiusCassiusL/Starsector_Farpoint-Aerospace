@@ -1,0 +1,123 @@
+{
+  "hullName": "Redoubt III Station Battery A",
+  "hullId": "fpa_redoubt_3_battery_a",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/farpoint/stations/fpa_redoubt_3_battery_a.png",
+  "style": "HIGH_TECH",
+  "height": 312,
+  "width": 476,
+  "center": [238, 156],
+  "moduleAnchor": [0, 0],
+  "collisionRadius": 237,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 246,
+  "viewOffset": 0,
+  "builtInMods": [
+    "supercomputer",
+    "reduced_explosion",
+    "always_detaches",
+    "armoredweapons"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 000",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 20,
+      "locations": [41.5, 90.3]
+    },
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 0,
+      "locations": [58.7, 0.8]
+    },
+    {
+      "id": "WS 002",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -20,
+      "locations": [41.5, -88.4]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 42,
+      "locations": [39.6, 167.6]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": -42,
+      "locations": [39.6, -165.6]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 42,
+      "locations": [10.4, 155.7]
+    },
+    {
+      "id": "WS 006",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": -42,
+      "locations": [10.5, -153.9]
+    }
+  ],
+  "engineSlots": [],
+  "bounds": [
+    148, 17,
+    148, -16,
+    124, -45,
+    127, -85,
+    119, -94,
+    119, -112,
+    93, -143,
+    93, -161,
+    77, -176,
+    74, -190,
+    39, -222,
+    18, -231,
+    7, -231,
+    -3, -223,
+    -21, -227,
+    -82, -186,
+    -106, -156,
+    -143, -135,
+    -143, 137,
+    -104, 159,
+    -81, 188,
+    -21, 229,
+    -3, 224,
+    7, 233,
+    18, 233,
+    39, 224,
+    73, 193,
+    77, 178,
+    93, 163,
+    93, 145,
+    119, 114,
+    119, 96,
+    127, 87,
+    125, 46
+  ]
+}

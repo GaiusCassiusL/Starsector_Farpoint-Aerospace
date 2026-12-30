@@ -1,6 +1,20 @@
 # Farpoint Aerospace
 
-Inspired by the Apogee and other survey vessels, Farpoint Aerospace 0.21.27 adds eighteen ships and two carrier wings to Starsector 0.98a-RC8. All use vanilla weapons. Each ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
+Inspired by the Apogee and other survey vessels, Farpoint Aerospace 0.21.28 adds eighteen ships, two carrier wings, and the Redoubt orbital station to Starsector 0.98a-RC8. All use vanilla weapons. Each mobile ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
+
+## Building a Redoubt
+
+At a colony with a working spaceport and no existing orbital station, open the construction menu and select **Orbital Station → Farpoint Redoubt**. Upgrade the completed station twice through the colony screen. The Redoubt uses the same construction costs, build times, and upkeep settings as the corresponding high-tech stations. No blueprint is required.
+
+| Tier | Build time | Heavy energy mounts | Point defense | Fighter complement |
+| --- | ---: | ---: | ---: | --- |
+| I · Orbital Station | 90 days | 6 | 0 | None |
+| II · Battlestation | 120 days | 6 | 12 | 2 Swift wings, 1 Petrel wing |
+| III · Star Fortress | 180 days | 9 | 21 | 3 Swift wings, 3 Petrel wings |
+
+Each tier has three separately shielded gun platforms. The two upper tiers add three destructible hangar modules. The Star Fortress also deploys Gargoyle defense drones.
+
+For a quick test with Console Commands, open a test colony's market and run `addindustry fpa_orbitalstation` if the colony has no orbital station. Start each upgrade normally and run `fastbuild` to finish construction. This command also completes other active construction at that colony.
 
 | Ship | Role | DP | OP | Ship system |
 | --- | --- | ---: | ---: | --- |
@@ -64,13 +78,13 @@ You can swap wings in refit. Switching from Swifts to Petrels costs 5 additional
 | Swift interceptor | 4 | 8 | Fighter IR Pulse Laser and PD Laser |
 | Petrel torpedo bomber | 2 | 13 | One Atropos torpedo per sortie |
 
-## Availability
+## Ship and wing availability
 
 Independents and Tri-Tachyon have access to the ships and wings. The Expedition Systems Package unlocks all thirteen subcapital ships and both wings. The Capital Systems Package unlocks Breakwater, Rampart, Foundry, Headwater, and Portage.
 
 ## Installation and saves
 
-Close Starsector and move any older Farpoint folder out of `Starsector/mods/` before extracting `Farpoint_Aerospace_0.21.27.zip` there. The archive contains its own mod folder. Enable Farpoint Aerospace 0.21.27 in the launcher.
+Close Starsector and move any older Farpoint folder out of `Starsector/mods/` before extracting `Farpoint_Aerospace_0.21.28.zip` there. The archive contains its own mod folder. Enable Farpoint Aerospace 0.21.28 in the launcher.
 
 If you download the source from GitHub, place the folder containing `mod_info.json` directly inside `Starsector/mods/`. The Java sources load in the game without a separate build step.
 

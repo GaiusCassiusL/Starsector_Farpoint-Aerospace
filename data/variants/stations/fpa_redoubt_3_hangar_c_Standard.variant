@@ -1,0 +1,28 @@
+{
+  "variantId": "fpa_redoubt_3_hangar_c_Standard",
+  "hullId": "fpa_redoubt_3_hangar_c",
+  "displayName": "Standard",
+  "fluxCapacitors": 10,
+  "fluxVents": 10,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "fluxbreakers"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 000": "pdlaser",
+        "WS 001": "pdlaser",
+        "WS 002": "pdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "fpa_swift_wing",
+    "fpa_petrel_wing"
+  ]
+}

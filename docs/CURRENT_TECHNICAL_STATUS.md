@@ -1,6 +1,22 @@
 # Farpoint Aerospace technical notes
 
-The roster has eighteen ships with three fits each, plus two fighter variants. Each fit uses vanilla weapons, fills every weapon slot, and has at most five groups. The PNGs contain no mounted weapons. The game reads slot coordinates from the hull files and assignments from the variants.
+The mobile roster has eighteen ships with three fits each, plus two fighter variants. Redoubt adds three station cores and fifteen attached modules across its three tiers. Each fit uses vanilla weapons and fills every weapon slot. The PNGs contain no mounted weapons. The game reads slot coordinates from the hull files and assignments from the variants.
+
+## Redoubt station chain
+
+| Industry ID | Station variant | Assembled canvas | Main battery on each of three platforms |
+| --- | --- | ---: | --- |
+| `fpa_orbitalstation` | `fpa_redoubt_1_Standard` | 576 × 576 | High Intensity Laser and Autopulse Laser |
+| `fpa_battlestation` | `fpa_redoubt_2_Standard` | 736 × 736 | Tachyon Lance and Autopulse Laser |
+| `fpa_starfortress` | `fpa_redoubt_3_Standard` | 896 × 896 | Tachyon Lance, High Intensity Laser and Autopulse Laser |
+
+The three entries in `data/campaign/industries.csv` use the vanilla OrbitalStation plugin. The orbital station is a sub-item of the existing station category. Upgrade and downgrade links connect each adjacent pair. These structures use the usual station slot and require a functional spaceport. They are excluded from the mobile fleet lists and blueprint packages.
+
+Each core rotates and shares flux dissipation using vanilla hullmods. Vast Bulk protects the core. All attached modules can be destroyed individually and detach on destruction. Each battery faces outward with its own front shield. The assembled art comes from the full-resolution Redoubt sprites. Each module's local coordinates use its own center and its parent slot angle.
+
+Tier II adds 12 point-defense lasers and three single-bay galleries carrying two Swift wings and one Petrel wing in total. Tier III has 21 point-defense lasers, three double-bay galleries with one wing of each type per gallery, and the vanilla high-tech station drone launcher. Each bay has four launch positions. Hangar modules use Fighter Chassis Storage and Recall Device.
+
+## Mobile hulls
 
 | Hull | Sprite in pixels | Weapon slots | Engines |
 | --- | ---: | --- | ---: |
@@ -107,9 +123,11 @@ The remaining small energy mounts on these two ships use Burst PD Lasers or LR P
 - Caliper, Meridian, and Cobalt use `fpa_survey_burst`. Breakwater and Cradle use `fpa_maintenance_field`. Overlapping fields apply the strongest bonus for each effect.
 - The `fpa_exp_bp` tag covers the thirteen subcapital ships and both wings. The `fpa_capital_bp` tag covers Breakwater, Rampart, Foundry, Headwater, and Portage.
 - Swift and Petrel use `fpa_swift_wing` and `fpa_petrel_wing` in `data/hulls/wing_data.csv`. Each costs one carrier bay. The fighter variants use the vanilla `no_weapon_flux` hullmod.
-- The mod ID is `farpoint_aerospace` and the release version is `0.21.27`.
+- The mod ID is `farpoint_aerospace` and the release version is `0.21.28`.
 
 ## Validation
+
+The station tests reconstructed the sprites from the module PNGs and attachment slots, checked all visible pixels against the approved artwork at combat scale, and checked weapon footprints at rest. All 54 station weapons and nine launch bays were matched to their respective modules. A simulated colony using the installed OrbitalStation class verified the spaceport requirement, variant selection, entity transfer between upgrades, and stability bonuses. These checks do not cover live campaign rendering, combat AI, shield behavior, or fighter recovery.
 
 Static checks covered sprite dimensions, weapon and engine locations, bounds, vanilla weapon and hullmod IDs, slot compatibility, ship OP budgets including wings, bay counts, launch positions, faction lists, fleet roles, and blueprint tags.
 

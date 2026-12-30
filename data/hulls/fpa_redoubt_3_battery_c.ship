@@ -1,0 +1,131 @@
+{
+  "hullName": "Redoubt III Station Battery C",
+  "hullId": "fpa_redoubt_3_battery_c",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/farpoint/stations/fpa_redoubt_3_battery_c.png",
+  "style": "HIGH_TECH",
+  "height": 344,
+  "width": 404,
+  "center": [202, 172],
+  "moduleAnchor": [0, 0],
+  "collisionRadius": 223,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 232,
+  "viewOffset": 0,
+  "builtInMods": [
+    "supercomputer",
+    "reduced_explosion",
+    "always_detaches",
+    "armoredweapons"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 000",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -10,
+      "locations": [78.1, 59.7]
+    },
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -30,
+      "locations": [55.4, -15.6]
+    },
+    {
+      "id": "WS 002",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -50,
+      "locations": [8.5, -81]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 16,
+      "locations": [85.7, 150.5]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 12,
+      "locations": [66.3, 137.2]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 11,
+      "locations": [99.1, 129.2]
+    },
+    {
+      "id": "WS 006",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": -67,
+      "locations": [-52.1, -125.1]
+    },
+    {
+      "id": "WS 007",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": -66,
+      "locations": [-30.4, -145.3]
+    }
+  ],
+  "engineSlots": [],
+  "bounds": [
+    167, 86,
+    150, 29,
+    156, 8,
+    145, -21,
+    153, -42,
+    143, -73,
+    110, -89,
+    106, -105,
+    85, -132,
+    60, -144,
+    40, -175,
+    24, -177,
+    15, -188,
+    -25, -194,
+    -33, -185,
+    -50, -185,
+    -63, -171,
+    -76, -170,
+    -104, -128,
+    -103, -115,
+    -131, -79,
+    -133, -63,
+    -168, -17,
+    -81, 151,
+    -47, 168,
+    -3, 174,
+    35, 190,
+    59, 190,
+    71, 197,
+    106, 193,
+    142, 154,
+    154, 127,
+    153, 109
+  ]
+}

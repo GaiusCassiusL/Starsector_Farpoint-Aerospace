@@ -1,0 +1,30 @@
+{
+  "variantId": "fpa_redoubt_1_battery_b_Standard",
+  "hullId": "fpa_redoubt_1_battery_b",
+  "displayName": "Standard",
+  "fluxCapacitors": 10,
+  "fluxVents": 10,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "fluxbreakers"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 000": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "autopulse"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

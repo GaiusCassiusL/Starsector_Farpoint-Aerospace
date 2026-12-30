@@ -1,0 +1,82 @@
+{
+  "hullName": "Redoubt I",
+  "hullId": "fpa_redoubt_1",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/ships/farpoint/stations/fpa_redoubt_1.png",
+  "style": "HIGH_TECH",
+  "height": 206,
+  "width": 206,
+  "center": [103, 103],
+  "collisionRadius": 308,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 308,
+  "viewOffset": 0,
+  "builtInMods": [
+    "vastbulk",
+    "axialrotation",
+    "supercomputer",
+    "shared_flux_sink"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 000",
+      "type": "STATION_MODULE",
+      "size": "LARGE",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": 0,
+      "locations": [199, 2]
+    },
+    {
+      "id": "WS 001",
+      "type": "STATION_MODULE",
+      "size": "LARGE",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": 90,
+      "locations": [-107, 168]
+    },
+    {
+      "id": "WS 002",
+      "type": "STATION_MODULE",
+      "size": "LARGE",
+      "mount": "HARDPOINT",
+      "arc": 4,
+      "angle": -90,
+      "locations": [-108, -168]
+    }
+  ],
+  "engineSlots": [],
+  "bounds": [
+    99, 50,
+    99, -50,
+    90, -44,
+    74, -42,
+    66, -59,
+    59, -64,
+    58, -74,
+    41, -73,
+    18, -87,
+    -5, -85,
+    -7, -98,
+    -10, -98,
+    -33, -90,
+    -88, -59,
+    -77, -45,
+    -94, -20,
+    -94, 19,
+    -78, 43,
+    -89, 57,
+    -85, 61,
+    -33, 90,
+    -7, 98,
+    -5, 85,
+    18, 87,
+    41, 73,
+    58, 74,
+    58, 65,
+    66, 59,
+    74, 42,
+    91, 44
+  ]
+}
