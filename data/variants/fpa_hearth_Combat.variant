@@ -1,0 +1,26 @@
+{
+  "variantId": "fpa_hearth_Combat",
+  "hullId": "fpa_hearth",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 5,
+  "fluxVents": 4,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "militarized_subsystems",
+    "hardenedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "vulcan",
+        "WS 002": "vulcan"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": ["fpa_swift_wing"]
+}

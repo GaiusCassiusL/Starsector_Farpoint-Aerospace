@@ -1,0 +1,97 @@
+{
+  "combatSmall": {
+    "fpa_caliper_standard": 4,
+    "fpa_caliper_Expedition": 4,
+    "fpa_caliper_Combat": 2
+  },
+  "combatMedium": {
+    "fpa_meridian_standard": 4,
+    "fpa_meridian_Combat": 5,
+    "fpa_meridian_Expedition": 2
+  },
+  "combatCapital": {
+    "fpa_breakwater_standard": 6,
+    "fpa_breakwater_Combat": 8,
+    "fpa_breakwater_Expedition": 4,
+    "fpa_rampart_standard": 4,
+    "fpa_rampart_Expedition": 2,
+    "fpa_rampart_Combat": 4
+  },
+  "combatLarge": {
+    "fpa_osprey_standard": 3,
+    "fpa_osprey_Expedition": 1,
+    "fpa_osprey_Combat": 3,
+    "fpa_pinion_standard": 2,
+    "fpa_pinion_Expedition": 1,
+    "fpa_pinion_Combat": 2,
+    "fpa_rift_standard": 2,
+    "fpa_rift_Expedition": 1,
+    "fpa_rift_Combat": 2,
+    "fpa_cobalt_standard": 3,
+    "fpa_cobalt_Expedition": 2,
+    "fpa_cobalt_Combat": 2,
+    "fpa_asterion_standard": 4,
+    "fpa_asterion_Expedition": 2,
+    "fpa_asterion_Combat": 4
+  },
+  "tug": {
+    "fpa_capstan_standard": 6,
+    "fpa_capstan_Expedition": 3,
+    "fpa_capstan_Combat": 1
+  },
+  "utility": {
+    "fpa_capstan_Expedition": 3,
+    "fpa_cradle_standard": 5,
+    "fpa_cradle_Expedition": 4,
+    "fpa_cradle_Combat": 1
+  },
+  "crig": {
+    "fpa_capstan_standard": 3,
+    "fpa_capstan_Expedition": 6,
+    "fpa_capstan_Combat": 1
+  },
+  "freighterMedium": {
+    "fpa_causeway_standard": 6,
+    "fpa_causeway_Expedition": 3,
+    "fpa_causeway_Combat": 1
+  },
+  "civilianRandom": {
+    "fpa_capstan_standard": 0.5,
+    "fpa_causeway_standard": 1,
+    "fpa_relay_standard": 0.7,
+    "fpa_dewpoint_standard": 0.6,
+    "fpa_hearth_standard": 0.5,
+    "fpa_cradle_standard": 0.4,
+    "fpa_foundry_standard": 0.2,
+    "fpa_headwater_standard": 0.1,
+    "fpa_portage_standard": 0.1
+  },
+  "freighterSmall": {
+    "fpa_relay_standard": 5,
+    "fpa_relay_Expedition": 4,
+    "fpa_relay_Combat": 1
+  },
+  "tankerMedium": {
+    "fpa_dewpoint_standard": 5,
+    "fpa_dewpoint_Expedition": 4,
+    "fpa_dewpoint_Combat": 1
+  },
+  "tankerLarge": {
+    "fpa_headwater_standard": 5,
+    "fpa_headwater_Expedition": 4,
+    "fpa_headwater_Combat": 1
+  },
+  "linerLarge": {
+    "fpa_hearth_standard": 5,
+    "fpa_hearth_Expedition": 4,
+    "fpa_hearth_Combat": 1
+  },
+  "freighterLarge": {
+    "fpa_foundry_standard": 5,
+    "fpa_foundry_Expedition": 4,
+    "fpa_foundry_Combat": 1,
+    "fpa_portage_standard": 5,
+    "fpa_portage_Expedition": 4,
+    "fpa_portage_Combat": 1
+  }
+}

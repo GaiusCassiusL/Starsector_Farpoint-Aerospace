@@ -1,0 +1,60 @@
+{
+  "variantId": "fpa_asterion_Expedition",
+  "hullId": "fpa_asterion",
+  "displayName": "Expedition",
+  "goalVariant": true,
+  "fluxCapacitors": 28,
+  "fluxVents": 30,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "targetingunit",
+    "efficiency_overhaul"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "hveldriver",
+        "WS 002": "hveldriver"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "ionbeam",
+        "WS 004": "ionbeam"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "gravitonbeam",
+        "WS 006": "gravitonbeam"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 007": "pilum",
+        "WS 008": "pilum"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 009": "lrpdlaser",
+        "WS 010": "lrpdlaser",
+        "WS 011": "lrpdlaser",
+        "WS 012": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

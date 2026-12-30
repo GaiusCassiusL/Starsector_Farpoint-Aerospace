@@ -1,0 +1,45 @@
+{
+  "variantId": "fpa_portage_Combat",
+  "hullId": "fpa_portage",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 14,
+  "fluxVents": 14,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "militarized_subsystems",
+    "hardenedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "lightdualmg",
+        "WS 002": "lightdualmg"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "dualflak",
+        "WS 004": "dualflak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "pdburst",
+        "WS 006": "pdburst"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "fpa_swift_wing",
+    "fpa_petrel_wing"
+  ]
+}

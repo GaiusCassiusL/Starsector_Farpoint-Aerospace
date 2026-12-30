@@ -1,0 +1,36 @@
+{
+  "variantId": "fpa_headwater_Expedition",
+  "hullId": "fpa_headwater",
+  "displayName": "Expedition",
+  "goalVariant": true,
+  "fluxCapacitors": 20,
+  "fluxVents": 18,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "auxiliary_fuel_tanks",
+    "efficiency_overhaul"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "flak",
+        "WS 002": "flak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "vulcan",
+        "WS 004": "vulcan"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "fpa_swift_wing"
+  ]
+}

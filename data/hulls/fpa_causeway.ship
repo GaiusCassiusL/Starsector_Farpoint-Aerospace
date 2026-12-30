@@ -1,0 +1,156 @@
+{
+  "hullName": "Causeway",
+  "hullId": "fpa_causeway",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/ships/farpoint/fpa_causeway.png",
+  "style": "HIGH_TECH",
+  "height": 274,
+  "width": 126,
+  "center": [63, 131],
+  "collisionRadius": 147,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 151,
+  "viewOffset": 0,
+  "builtInMods": [
+    "civgrade",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": 50,
+      "locations": [97, 44]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": -50,
+      "locations": [97, -43]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": 120,
+      "locations": [-96.8, 44.9]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": -120,
+      "locations": [-96.8, -43.9]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 20,
+      "angle": 55,
+      "locations": [95, 51]
+    },
+    {
+      "id": "WS 006",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 20,
+      "angle": -55,
+      "locations": [95, -48]
+    },
+    {
+      "id": "WS 007",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 20,
+      "angle": 125,
+      "locations": [-90, 50]
+    },
+    {
+      "id": "WS 008",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HIDDEN",
+      "arc": 20,
+      "angle": -125,
+      "locations": [-90, -47]
+    },
+    {
+      "id": "WS 009",
+      "size": "MEDIUM",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 15,
+      "angle": 0,
+      "locations": [99, 23, 99, 8, 99, -8, 99, -23]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-124, 29.5],
+      "length": 45,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 12,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-124, 9.5],
+      "length": 45,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 12,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-124, -9],
+      "length": 45,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 12,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-124, -28.3],
+      "length": 45,
+      "width": 12,
+      "angle": 180,
+      "contrailSize": 12,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    116, 46,
+    116, 38,
+    110, 30,
+    110, -41,
+    97, -54,
+    81, -45,
+    68, -54,
+    30, -54,
+    18, -59,
+    -73, -48,
+    -96, -53,
+    -117, -41,
+    -126, -34,
+    -126, 34,
+    -101, 52,
+    -76, 49,
+    73, 52,
+    81, 48,
+    92, 59
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "variantId": "fpa_relay_Combat",
+  "hullId": "fpa_relay",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 3,
+  "fluxVents": 2,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "militarized_subsystems",
+    "hardenedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "vulcan"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": ["fpa_swift_wing"]
+}

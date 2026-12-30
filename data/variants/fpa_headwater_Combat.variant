@@ -1,0 +1,36 @@
+{
+  "variantId": "fpa_headwater_Combat",
+  "hullId": "fpa_headwater",
+  "displayName": "Combat",
+  "goalVariant": true,
+  "fluxCapacitors": 11,
+  "fluxVents": 10,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "militarized_subsystems",
+    "hardenedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "dualflak",
+        "WS 002": "dualflak"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "pdburst",
+        "WS 004": "pdburst"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "fpa_swift_wing"
+  ]
+}

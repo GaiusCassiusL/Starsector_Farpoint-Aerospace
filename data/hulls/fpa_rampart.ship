@@ -1,0 +1,204 @@
+{
+  "hullName": "Rampart",
+  "hullId": "fpa_rampart",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/ships/farpoint/fpa_rampart.png",
+  "style": "HIGH_TECH",
+  "height": 400,
+  "width": 322,
+  "center": [161, 191],
+  "collisionRadius": 208,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 212,
+  "viewOffset": 0,
+  "builtInMods": [
+    "armoredweapons",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 174,
+      "angle": 0,
+      "locations": [125.9, -45.8]
+    },
+    {
+      "id": "WS 002",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -10,
+      "locations": [38.9, -45.5]
+    },
+    {
+      "id": "WS 003",
+      "size": "LARGE",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 35,
+      "locations": [5.1, 73.4]
+    },
+    {
+      "id": "WS 004",
+      "size": "LARGE",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": -35,
+      "locations": [-32.1, -96]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 15,
+      "locations": [46.7, 52]
+    },
+    {
+      "id": "WS 006",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -30,
+      "locations": [-9, -120.7]
+    },
+    {
+      "id": "WS 007",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 240,
+      "angle": 65,
+      "locations": [-16.6, 121]
+    },
+    {
+      "id": "WS 008",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 240,
+      "angle": -70,
+      "locations": [-64.3, -146]
+    },
+    {
+      "id": "WS 009",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": 95,
+      "locations": [-69.4, 136.5]
+    },
+    {
+      "id": "WS 010",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 265,
+      "angle": -105,
+      "locations": [-103, -143.7]
+    },
+    {
+      "id": "WS 011",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": 115,
+      "locations": [-103, 146.3]
+    },
+    {
+      "id": "WS 012",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 265,
+      "angle": 155,
+      "locations": [-128.1, 131.9]
+    },
+    {
+      "id": "WS 013",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 265,
+      "angle": -155,
+      "locations": [-125.2, -131.9]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-177, 82],
+      "length": 79,
+      "width": 28,
+      "angle": 180,
+      "contrailSize": 28,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-178, 39.2],
+      "length": 79,
+      "width": 28,
+      "angle": 180,
+      "contrailSize": 28,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-178, -1.5],
+      "length": 79,
+      "width": 28,
+      "angle": 180,
+      "contrailSize": 28,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-178, -42],
+      "length": 79,
+      "width": 28,
+      "angle": 180,
+      "contrailSize": 28,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-177, -81.6],
+      "length": 79,
+      "width": 28,
+      "angle": 180,
+      "contrailSize": 28,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    199, -35,
+    199, -54,
+    161, -75,
+    87, -88,
+    15, -77,
+    29, -89,
+    23, -108,
+    -11, -132,
+    -29, -133,
+    -67, -157,
+    -117, -152,
+    -154, -116,
+    -185, -92,
+    -185, 93,
+    -153, 118,
+    -117, 156,
+    -68, 157,
+    -15, 134,
+    52, 88,
+    79, 51,
+    62, 34,
+    73, 10,
+    169, -19
+  ]
+}

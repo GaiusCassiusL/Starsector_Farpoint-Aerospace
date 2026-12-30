@@ -1,0 +1,65 @@
+{
+  "hullName": "Petrel",
+  "hullId": "fpa_petrel",
+  "hullSize": "FIGHTER",
+  "spriteName": "graphics/ships/farpoint/fpa_petrel.png",
+  "style": "HIGH_TECH",
+  "height": 36,
+  "width": 42,
+  "center": [21, 18],
+  "collisionRadius": 21,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 23,
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HIDDEN",
+      "arc": 5,
+      "angle": 0,
+      "locations": [-1, 0]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-14, 11],
+      "length": 26,
+      "width": 6.5,
+      "angle": 180,
+      "contrailSize": 6.5,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-14, -11],
+      "length": 26,
+      "width": 6.5,
+      "angle": 180,
+      "contrailSize": 6.5,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    16, 8,
+    16, 5,
+    4, 7,
+    12, 1,
+    12, -1,
+    4, -7,
+    16, -5,
+    16, -8,
+    8, -15,
+    -2, -20,
+    -11, -16,
+    -15, -13,
+    -15, -8,
+    -8, -4,
+    -8, 4,
+    -15, 8,
+    -15, 13,
+    -11, 17,
+    -2, 20,
+    8, 15
+  ]
+}
