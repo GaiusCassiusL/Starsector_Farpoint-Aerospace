@@ -1,0 +1,32 @@
+{
+  "variantId": "fpa_redoubt_2_Standard",
+  "hullId": "fpa_redoubt_2",
+  "displayName": "Battlestation",
+  "fluxCapacitors": 0,
+  "fluxVents": 0,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [],
+  "modules": [
+    {
+      "WS 000": "fpa_redoubt_2_battery_a_Standard"
+    },
+    {
+      "WS 001": "fpa_redoubt_2_battery_b_Standard"
+    },
+    {
+      "WS 002": "fpa_redoubt_2_battery_c_Standard"
+    },
+    {
+      "WS 003": "fpa_redoubt_2_hangar_a_Standard"
+    },
+    {
+      "WS 004": "fpa_redoubt_2_hangar_b_Standard"
+    },
+    {
+      "WS 005": "fpa_redoubt_2_hangar_c_Standard"
+    }
+  ],
+  "wings": []
+}

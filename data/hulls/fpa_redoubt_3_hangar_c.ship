@@ -1,0 +1,97 @@
+{
+  "hullName": "Redoubt III Flight Gallery C",
+  "hullId": "fpa_redoubt_3_hangar_c",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/farpoint/stations/fpa_redoubt_3_hangar_c.png",
+  "style": "HIGH_TECH",
+  "height": 242,
+  "width": 300,
+  "center": [150, 121],
+  "moduleAnchor": [0, 0],
+  "collisionRadius": 146,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 146,
+  "viewOffset": 0,
+  "builtInMods": [
+    "supercomputer",
+    "reduced_explosion",
+    "always_detaches",
+    "chassis_storage"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 000",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": -9,
+      "locations": [58, -22.1]
+    },
+    {
+      "id": "WS 001",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 9,
+      "locations": [58, 46.1]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 0,
+      "locations": [72.7, 12.2]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "angle": 0,
+      "arc": 25,
+      "locations": [12.5, -19.5, 12.5, -28.8, 12.5, -38.2, 12.5, -47.5]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "angle": 0,
+      "arc": 25,
+      "locations": [12.5, 69.8, 12.5, 60.5, 12.5, 51, 12.5, 41.8]
+    }
+  ],
+  "engineSlots": [],
+  "bounds": [
+    116, 24,
+    116, -2,
+    82, -53,
+    82, -75,
+    71, -95,
+    54, -107,
+    40, -104,
+    23, -117,
+    -5, -117,
+    -44, -93,
+    -56, -74,
+    -84, -55,
+    -107, -56,
+    -117, -31,
+    -117, 55,
+    -108, 79,
+    -84, 79,
+    -60, 95,
+    -43, 118,
+    -6, 141,
+    24, 141,
+    39, 129,
+    55, 131,
+    66, 123,
+    82, 99,
+    83, 76
+  ]
+}

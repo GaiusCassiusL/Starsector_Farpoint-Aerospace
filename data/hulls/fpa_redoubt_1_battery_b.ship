@@ -1,0 +1,71 @@
+{
+  "hullName": "Redoubt I Station Battery B",
+  "hullId": "fpa_redoubt_1_battery_b",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/farpoint/stations/fpa_redoubt_1_battery_b.png",
+  "style": "HIGH_TECH",
+  "height": 230,
+  "width": 274,
+  "center": [137, 115],
+  "moduleAnchor": [0, 0],
+  "collisionRadius": 149,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 158,
+  "viewOffset": 0,
+  "builtInMods": [
+    "supercomputer",
+    "reduced_explosion",
+    "always_detaches"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 000",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 14,
+      "locations": [55.1, -24.4]
+    },
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 46,
+      "locations": [22.2, 55.5]
+    }
+  ],
+  "engineSlots": [],
+  "bounds": [
+    108, -21,
+    100, -42,
+    105, -68,
+    86, -118,
+    66, -129,
+    39, -121,
+    15, -128,
+    10, -124,
+    -18, -124,
+    -23, -119,
+    -35, -119,
+    -41, -112,
+    -50, -112,
+    -70, -100,
+    -78, -74,
+    -110, -14,
+    -104, -2,
+    -104, 17,
+    -97, 25,
+    -98, 34,
+    -77, 67,
+    -74, 82,
+    -31, 131,
+    -2, 131,
+    22, 125,
+    55, 99,
+    72, 63,
+    75, 45
+  ]
+}

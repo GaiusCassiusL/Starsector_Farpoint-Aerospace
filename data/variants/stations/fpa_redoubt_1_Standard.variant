@@ -1,0 +1,23 @@
+{
+  "variantId": "fpa_redoubt_1_Standard",
+  "hullId": "fpa_redoubt_1",
+  "displayName": "Orbital Station",
+  "fluxCapacitors": 0,
+  "fluxVents": 0,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [],
+  "modules": [
+    {
+      "WS 000": "fpa_redoubt_1_battery_a_Standard"
+    },
+    {
+      "WS 001": "fpa_redoubt_1_battery_b_Standard"
+    },
+    {
+      "WS 002": "fpa_redoubt_1_battery_c_Standard"
+    }
+  ],
+  "wings": []
+}

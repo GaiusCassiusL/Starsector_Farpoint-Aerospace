@@ -1,0 +1,111 @@
+{
+  "hullName": "Redoubt II Station Battery C",
+  "hullId": "fpa_redoubt_2_battery_c",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/farpoint/stations/fpa_redoubt_2_battery_c.png",
+  "style": "HIGH_TECH",
+  "height": 296,
+  "width": 392,
+  "center": [196, 148],
+  "moduleAnchor": [0, 0],
+  "collisionRadius": 211,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 220,
+  "viewOffset": 0,
+  "builtInMods": [
+    "supercomputer",
+    "reduced_explosion",
+    "always_detaches",
+    "armoredweapons"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 000",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -14,
+      "locations": [67.6, 25.3]
+    },
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": -46,
+      "locations": [28.2, -71]
+    },
+    {
+      "id": "WS 002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 24,
+      "locations": [66.5, 163.8]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": 15,
+      "locations": [86.3, 134.4]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": -78,
+      "locations": [-80, -101.2]
+    },
+    {
+      "id": "WS 005",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 230,
+      "angle": -76,
+      "locations": [-55.7, -133.9]
+    }
+  ],
+  "engineSlots": [],
+  "bounds": [
+    139, 23,
+    123, -23,
+    100, -60,
+    103, -71,
+    87, -113,
+    62, -152,
+    46, -155,
+    35, -171,
+    17, -171,
+    11, -181,
+    -14, -187,
+    -42, -186,
+    -85, -155,
+    -89, -138,
+    -112, -109,
+    -123, -63,
+    -144, -21,
+    -144, -2,
+    -87, 89,
+    -62, 149,
+    -41, 156,
+    -27, 151,
+    16, 166,
+    57, 191,
+    84, 191,
+    99, 170,
+    113, 169,
+    128, 147,
+    131, 87,
+    138, 74,
+    133, 38
+  ]
+}

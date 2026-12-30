@@ -1,0 +1,17 @@
+{
+  "variantId": "fpa_redoubt_2_hangar_c_Standard",
+  "hullId": "fpa_redoubt_2_hangar_c",
+  "displayName": "Standard",
+  "fluxCapacitors": 10,
+  "fluxVents": 10,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "fluxbreakers"
+  ],
+  "weaponGroups": [],
+  "modules": [],
+  "wings": [
+    "fpa_petrel_wing"
+  ]
+}
