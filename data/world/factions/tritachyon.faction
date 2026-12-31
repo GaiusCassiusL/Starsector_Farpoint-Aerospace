@@ -18,7 +18,12 @@
       "fpa_cradle": 0.013,
       "fpa_foundry": 0.004,
       "fpa_headwater": 0.003,
-      "fpa_portage": 0.002
+      "fpa_portage": 0.002,
+      "fpa_pavise": 0.012,
+      "fpa_shear": 0.025,
+      "fpa_quarrel": 0.02,
+      "fpa_horizon": 0.001,
+      "fpa_polaris": 0.002
     }
   },
   "shipsWhenImporting": {
@@ -40,7 +45,12 @@
       "fpa_cradle",
       "fpa_foundry",
       "fpa_headwater",
-      "fpa_portage"
+      "fpa_portage",
+      "fpa_pavise",
+      "fpa_shear",
+      "fpa_quarrel",
+      "fpa_horizon",
+      "fpa_polaris"
     ]
   },
   "knownShips": {
@@ -62,7 +72,12 @@
       "fpa_cradle",
       "fpa_foundry",
       "fpa_headwater",
-      "fpa_portage"
+      "fpa_portage",
+      "fpa_pavise",
+      "fpa_shear",
+      "fpa_quarrel",
+      "fpa_horizon",
+      "fpa_polaris"
     ]
   },
   "knownFighters": {

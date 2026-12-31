@@ -1,0 +1,100 @@
+{
+  "hullName": "Shear",
+  "hullId": "fpa_shear",
+  "hullSize": "DESTROYER",
+  "spriteName": "graphics/ships/farpoint/fpa_shear.png",
+  "style": "HIGH_TECH",
+  "height": 192,
+  "width": 84,
+  "center": [42, 92],
+  "collisionRadius": 100,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 105,
+  "viewOffset": 0,
+  "builtInMods": [
+    "armoredweapons",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 170,
+      "angle": 8,
+      "locations": [59.2, 20.6]
+    },
+    {
+      "id": "WS 002",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 170,
+      "angle": -8,
+      "locations": [59.2, -20.7]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 285,
+      "angle": 112,
+      "locations": [-37.3, 24.4]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 285,
+      "angle": -112,
+      "locations": [-37.3, -24.5]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-83, 12.6],
+      "length": 40,
+      "width": 12.4,
+      "angle": 180,
+      "contrailSize": 12.4,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-83, -12.6],
+      "length": 40,
+      "width": 12.4,
+      "angle": 180,
+      "contrailSize": 12.4,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    96, 16,
+    95, 9,
+    0, 7,
+    0, -7,
+    95, -9,
+    96, -16,
+    84, -28,
+    67, -34,
+    -12, -32,
+    -23, -38,
+    -33, -38,
+    -83, -21,
+    -88, -16,
+    -87, -7,
+    -77, -3,
+    -77, 3,
+    -85, 5,
+    -88, 9,
+    -85, 20,
+    -32, 38,
+    -23, 38,
+    -12, 32,
+    67, 34,
+    83, 29
+  ]
+}

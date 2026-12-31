@@ -1,0 +1,82 @@
+{
+  "variantId": "fpa_polaris_Expedition",
+  "hullId": "fpa_polaris",
+  "displayName": "Expedition",
+  "goalVariant": true,
+  "fluxCapacitors": 14,
+  "fluxVents": 50,
+  "quality": 0.5,
+  "permaMods": [],
+  "hullMods": [
+    "targetingunit",
+    "efficiency_overhaul",
+    "hardenedshieldemitter",
+    "stabilizedshieldemitter"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "hil",
+        "WS 002": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "gauss"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "ionbeam"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "hveldriver",
+        "WS 006": "hveldriver"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS 007": "pilum",
+        "WS 008": "pilum"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 009": "lrpdlaser",
+        "WS 010": "lrpdlaser",
+        "WS 011": "lrpdlaser",
+        "WS 012": "lrpdlaser",
+        "WS 013": "lrpdlaser",
+        "WS 014": "lrpdlaser",
+        "WS 015": "pdlaser",
+        "WS 016": "pdlaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 017": "pdlaser",
+        "WS 018": "pdlaser",
+        "WS 019": "lrpdlaser",
+        "WS 020": "lrpdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

@@ -2,7 +2,27 @@
 
 ![Farpoint Aerospace ships in formation](docs/farpoint-fleet.png)
 
-Farpoint Aerospace 1.0.0 adds eighteen ships, two fighter wings, and the three-tier Redoubt orbital station to Starsector 0.98a-RC8. Inspired by the Apogee and other survey vessels, the fleet uses vanilla weapons. Each ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
+Farpoint Aerospace 1.1.0-RC1 adds 23 ships, two fighter wings, and the three-tier Redoubt orbital station to Starsector 0.98a-RC8. Inspired by the Apogee and other survey vessels, the fleet uses vanilla weapons. Each ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
+
+## Testing the five new ships
+
+In a test campaign with Console Commands enabled, run one line at a time. For alternate loadouts, replace `_standard` with `_Combat` or `_Expedition`.
+
+```text
+addship fpa_pavise_standard
+addship fpa_shear_standard
+addship fpa_quarrel_standard
+addship fpa_horizon_standard
+addship fpa_polaris_standard
+```
+
+- **Pavise** covers a convoy with two widely spaced ballistic turrets. Use Accelerated Ammo Feeder when both turrets bear on the same target.
+- **Shear** uses Plasma Burn to close the gap for its paired energy weapons. Leave room to turn after the pass.
+- **Quarrel** carries a large energy turret on the starboard bow. On Standard, let the portside Hypervelocity Driver pressure shields before triggering High Energy Focus.
+- **Horizon** carries six large mounts. Keep damaged escorts within 1,100 units to benefit from Maintenance Field.
+- **Polaris** uses Survey Burst to bring its three large centerline turrets to bear. Its two survey dishes sit ahead of the missile batteries.
+
+Both survey battleships have built-in High Resolution Sensors and Surveying Equipment. Their starting deployment costs are 72 DP for Horizon and 64 DP for Polaris.
 
 ## Building a Redoubt
 
@@ -28,7 +48,10 @@ For a quick test with Console Commands, open a test colony's market and run `add
 | Dewpoint | Cryogenic fuel tanker | 4 | 38 | Flare Launcher |
 | Causeway | Modular freighter | 6 | 55 | Flare Launcher |
 | Hearth | Personnel transport | 9 | 52 | Active Flare Launcher |
+| Shear | Assault destroyer | 9 | 80 | Plasma Burn |
+| Pavise | Escort destroyer | 10 | 85 | Accelerated Ammo Feeder |
 | Cradle | Fleet repair tender | 11 | 65 | Maintenance Field |
+| Quarrel | Artillery destroyer | 11 | 95 | High Energy Focus |
 | Cobalt | Beam support cruiser | 15 | 105 | Survey Burst |
 | Osprey | Fast attack cruiser | 16 | 110 | High Energy Focus |
 | Pinion | Pursuit cruiser | 17 | 110 | Plasma Jets |
@@ -40,6 +63,8 @@ For a quick test with Console Commands, open a test colony's market and run `add
 | Portage | Heavy supply transport | 30 | 140 | Reserve Deployment |
 | Breakwater | Escort battleship | 52 | 255 | Maintenance Field |
 | Rampart | Line battleship | 56 | 290 | High Energy Focus |
+| Polaris | Survey battleship | 64 | 305 | Survey Burst |
+| Horizon | Heavy survey battleship | 72 | 335 | Maintenance Field |
 
 ## Testing the light cruisers
 
@@ -84,14 +109,18 @@ You can swap wings in refit. Switching from Swifts to Petrels costs 5 additional
 
 ## Ship and wing availability
 
-Independents and Tri-Tachyon have access to the ships and wings. The Expedition Systems Package unlocks all thirteen subcapital ships and both wings. The Capital Systems Package unlocks Breakwater, Rampart, Foundry, Headwater, and Portage.
+Independents and Tri-Tachyon have access to the ships and wings. The Expedition Systems Package unlocks all 16 subcapital ships and both wings. The Capital Systems Package unlocks Breakwater, Rampart, Horizon, Polaris, Foundry, Headwater, and Portage.
 
 ## Installation and saves
 
-Close Starsector and move any older Farpoint folder out of `Starsector/mods/` before extracting `Farpoint_Aerospace_1.0.0.zip` there. The archive contains its own mod folder. Enable Farpoint Aerospace 1.0.0 in the launcher.
+Close Starsector and move any older Farpoint folder out of `Starsector/mods/`. Extract `Farpoint_Aerospace_1.1.0-RC1.zip` into `Starsector/mods/`. Check that the manifest is at `Starsector/mods/Farpoint_Aerospace_1.1.0-RC1/mod_info.json`, then enable Farpoint Aerospace 1.1.0-RC1 in the launcher.
 
 If you download the source from GitHub, place the folder containing `mod_info.json` directly inside `Starsector/mods/`. The Java sources load in the game without a separate build step.
 
 Start a new campaign for this build. Older saves can reference removed ships, weapons, and scripts. Keep the previous build with any campaigns that depend on it.
+
+### Updates with TriOS
+
+If your copy lacks `farpoint_aerospace.version`, install this build once using the steps above. TriOS can then check for newer versions and download them from the repository’s `main` branch, including release candidates.
 
 See [technical notes](docs/CURRENT_TECHNICAL_STATUS.md) for loadouts and validation.
