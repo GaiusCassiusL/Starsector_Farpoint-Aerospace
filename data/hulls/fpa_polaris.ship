@@ -1,0 +1,338 @@
+{
+  "hullName": "Polaris",
+  "hullId": "fpa_polaris",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/ships/farpoint/fpa_polaris.png",
+  "style": "HIGH_TECH",
+  "height": 584,
+  "width": 268,
+  "center": [134, 273],
+  "collisionRadius": 309,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 317,
+  "viewOffset": 0,
+  "builtInMods": [
+    "hiressensors",
+    "surveying_equipment",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 160,
+      "angle": 0,
+      "locations": [128.4, -0.1]
+    },
+    {
+      "id": "WS 002",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 185,
+      "angle": 0,
+      "locations": [38.5, -0.1]
+    },
+    {
+      "id": "WS 003",
+      "size": "LARGE",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 205,
+      "angle": 0,
+      "locations": [-56, -0.1]
+    },
+    {
+      "id": "WS 004",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 195,
+      "angle": 0,
+      "locations": [196.4, -0.3]
+    },
+    {
+      "id": "WS 005",
+      "size": "MEDIUM",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 30,
+      "locations": [-79.4, 81.9]
+    },
+    {
+      "id": "WS 006",
+      "size": "MEDIUM",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -30,
+      "locations": [-79.5, -82]
+    },
+    {
+      "id": "WS 007",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 45,
+      "locations": [-140.8, 82.7]
+    },
+    {
+      "id": "WS 008",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": -45,
+      "locations": [-140.8, -82.7]
+    },
+    {
+      "id": "WS 009",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 220,
+      "angle": 36,
+      "locations": [172, 31.2]
+    },
+    {
+      "id": "WS 010",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 220,
+      "angle": -36,
+      "locations": [172.1, -31.4]
+    },
+    {
+      "id": "WS 011",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": 35,
+      "locations": [85, 78]
+    },
+    {
+      "id": "WS 012",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": -35,
+      "locations": [85, -78]
+    },
+    {
+      "id": "WS 013",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": 101,
+      "locations": [-2.8, 80.2]
+    },
+    {
+      "id": "WS 014",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 260,
+      "angle": -101,
+      "locations": [-2.8, -80.4]
+    },
+    {
+      "id": "WS 015",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 240,
+      "angle": 85,
+      "locations": [-7.6, 23.2]
+    },
+    {
+      "id": "WS 016",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 240,
+      "angle": -85,
+      "locations": [-7.6, -23.4]
+    },
+    {
+      "id": "WS 017",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 235,
+      "angle": 125,
+      "locations": [-96.6, 102.7]
+    },
+    {
+      "id": "WS 018",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 235,
+      "angle": -125,
+      "locations": [-96.6, -102.7]
+    },
+    {
+      "id": "WS 019",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 275,
+      "angle": 154,
+      "locations": [-177.5, 113.2]
+    },
+    {
+      "id": "WS 020",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 275,
+      "angle": -154,
+      "locations": [-177.5, -113.3]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-240, 89.9],
+      "length": 52,
+      "width": 18,
+      "angle": 180,
+      "contrailSize": 18,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-247, 63.8],
+      "length": 56,
+      "width": 18,
+      "angle": 180,
+      "contrailSize": 18,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-262, 40],
+      "length": 64,
+      "width": 17.4,
+      "angle": 180,
+      "contrailSize": 17.4,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-259.4, 16.4],
+      "length": 60,
+      "width": 17.6,
+      "angle": 180,
+      "contrailSize": 17.6,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-259.4, -17.2],
+      "length": 60,
+      "width": 17.6,
+      "angle": 180,
+      "contrailSize": 17.6,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-262, -40.3],
+      "length": 64,
+      "width": 17.4,
+      "angle": 180,
+      "contrailSize": 17.4,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-247, -64.1],
+      "length": 56,
+      "width": 18,
+      "angle": 180,
+      "contrailSize": 18,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-240, -90.3],
+      "length": 52,
+      "width": 18,
+      "angle": 180,
+      "contrailSize": 18,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    306, 1,
+    282, -1,
+    292, -4,
+    228, -27,
+    208, -28,
+    195, -37,
+    138, -51,
+    123, -52,
+    116, -44,
+    82, -35,
+    61, -35,
+    59, -52,
+    96, -71,
+    114, -73,
+    96, -74,
+    109, -77,
+    95, -78,
+    79, -102,
+    58, -112,
+    52, -122,
+    26, -122,
+    -6, -92,
+    -28, -84,
+    -94, -123,
+    -194, -129,
+    -226, -116,
+    -246, -99,
+    -244, -78,
+    -254, -69,
+    -252, -53,
+    -264, -52,
+    -268, -46,
+    -268, -34,
+    -262, -29,
+    -265, -11,
+    -255, -2,
+    -265, 11,
+    -262, 29,
+    -268, 34,
+    -267, 49,
+    -252, 52,
+    -254, 68,
+    -244, 78,
+    -246, 99,
+    -226, 116,
+    -196, 128,
+    -94, 123,
+    -28, 84,
+    -5, 92,
+    27, 122,
+    52, 122,
+    59, 111,
+    80, 100,
+    96, 77,
+    109, 77,
+    97, 73,
+    114, 73,
+    96, 71,
+    59, 52,
+    61, 35,
+    83, 35,
+    116, 44,
+    124, 52,
+    137, 51,
+    195, 37,
+    208, 28,
+    228, 27,
+    292, 4,
+    282, 1
+  ]
+}

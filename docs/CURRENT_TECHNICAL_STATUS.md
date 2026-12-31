@@ -1,6 +1,10 @@
 # Farpoint Aerospace technical notes
 
-The mobile roster has eighteen ships with three fits each, plus two fighter variants. Redoubt adds three station cores and fifteen attached modules across its three tiers. Each fit uses vanilla weapons and fills every weapon slot. The PNGs contain no mounted weapons. The game reads slot coordinates from the hull files and assignments from the variants.
+The mobile roster has 23 ships with three fits each, plus two fighter variants. Redoubt adds three station cores and fifteen attached modules across its three tiers. Each fit uses vanilla weapons and fills every weapon slot. The PNGs contain no mounted weapons. The game reads slot coordinates from the hull files and assignments from the variants.
+
+## TriOS updates
+
+TriOS reads `data/config/version/version_files.csv` to locate `farpoint_aerospace.version`. When publishing an update, match its `modVersion` to `version` in `mod_info.json` and update `CHANGELOG.md` in the same pull request. Keep any release candidate suffix in the patch field, such as `"0-RC1"`. Merging the version change into `main` makes that build available through TriOS.
 
 ## Redoubt station chain
 
@@ -24,6 +28,9 @@ Tier II adds 12 point-defense lasers and three single-bay galleries carrying two
 | Petrel | 42 × 36 | 1 hidden small missile | 2 |
 | Relay | 48 × 126 | 1 small hybrid | 2 |
 | Caliper | 62 × 122 | 2 small energy, 1 small synergy | 2 |
+| Pavise | 170 × 172 | 2 medium ballistic, 2 small energy | 3 |
+| Shear | 84 × 192 | 2 medium energy, 2 small hybrid | 2 |
+| Quarrel | 82 × 232 | 1 large energy, 1 medium hybrid, 2 small hybrid | 3 |
 | Capstan | 94 × 206 | 2 small hybrid, 2 small energy | 2 |
 | Dewpoint | 62 × 216 | 1 small hybrid, plus 2 flare ports | 2 |
 | Causeway | 126 × 274 | 4 small energy, plus 4 separate flare ports | 4 |
@@ -40,6 +47,22 @@ Tier II adds 12 point-defense lasers and three single-bay galleries carrying two
 | Portage | 356 × 476 | 2 medium hybrid, 4 small hybrid | 6 |
 | Breakwater | 288 × 352 | 3 large, 4 medium, 7 small | 6 |
 | Rampart | 322 × 400 | 4 large, 9 small | 5 |
+| Horizon | 314 × 536 | 2 large energy, 2 large hybrid, 2 large synergy, 1 medium hybrid, 6 small energy, 2 small hybrid | 7 |
+| Polaris | 268 × 584 | 2 large energy, 1 large hybrid, 3 medium synergy, 2 medium hybrid, 8 small energy, 4 small hybrid | 8 |
+
+## Combat destroyers and survey battleships
+
+Pavise, Shear and Quarrel use the `DESTROYER` hull size and the `combatMedium` campaign role. Meridian uses `CRUISER` and `combatLarge`. Both survey battleships use `CAPITAL_SHIP` and `combatCapital`.
+
+| Ship | Additional built-in hullmods | Standard primary and secondary weapons |
+| --- | --- | --- |
+| Pavise | Advanced Turret Gyros | Heavy Mauler and Hypervelocity Driver |
+| Shear | Armored Weapon Mounts | Phase Lance and Pulse Laser |
+| Quarrel | Advanced Optics | High Intensity Laser and Hypervelocity Driver |
+| Horizon | High Resolution Sensors, Surveying Equipment | Tachyon Lance, High Intensity Laser, two Mark IX Autocannons, two Hurricane MIRV Launchers and Hypervelocity Driver |
+| Polaris | High Resolution Sensors, Surveying Equipment | Tachyon Lance, High Intensity Laser, Mark IX Autocannon, Graviton Beam, two Hypervelocity Drivers and two Harpoon pods |
+
+Quarrel uses a larger export of the selected artwork to space its portside mounts. Polaris has a single collision outline around its connected hull and crossbeams. Its enclosed truss openings are inside the collision boundary.
 
 ## Light cruiser loadouts
 
@@ -109,7 +132,7 @@ The original two ships retain their fits. Meridian uses 135 OP and 30 vents. Bre
 | Breakwater Expedition | High Intensity Laser, two Gauss Cannons | Flak Cannons, Pilum launchers | 37 |
 | Breakwater Combat | Plasma Cannon, two Mark IX Autocannons | Dual Flak Cannons, Sabot pods | 28 |
 
-The remaining small energy mounts on these two ships use Burst PD Lasers or LR PD Lasers. All eighteen Expedition fits use Efficiency Overhaul.
+The remaining small energy mounts on these two ships use Burst PD Lasers or LR PD Lasers. All 23 Expedition fits use Efficiency Overhaul.
 
 - Caliper trades the Tactical Laser and Harpoons for an Ion Cannon and Sabots on its Combat fit.
 - Capstan keeps all four guns on the hull, clear of the salvage arms. Its Combat fit combines Light Dual Machine Guns and Burst PD Lasers.
@@ -119,17 +142,19 @@ The remaining small energy mounts on these two ships use Burst PD Lasers or LR P
 
 ## Runtime
 
-- All eighteen ships use `fpa_expedition_architecture`. The ship systems and hullmod load their scripts directly.
-- Caliper, Meridian, and Cobalt use `fpa_survey_burst`. Breakwater and Cradle use `fpa_maintenance_field`. Overlapping fields apply the strongest bonus for each effect.
-- The `fpa_exp_bp` tag covers the thirteen subcapital ships and both wings. The `fpa_capital_bp` tag covers Breakwater, Rampart, Foundry, Headwater, and Portage.
+- All 23 ships use `fpa_expedition_architecture`. The ship systems and hullmod load their scripts directly.
+- Caliper, Meridian, Cobalt and Polaris use `fpa_survey_burst`. Breakwater, Cradle and Horizon use `fpa_maintenance_field`. Overlapping fields apply the strongest bonus for each effect.
+- The `fpa_exp_bp` tag covers the 16 subcapital ships and both wings. The `fpa_capital_bp` tag covers Breakwater, Rampart, Horizon, Polaris, Foundry, Headwater and Portage.
 - Swift and Petrel use `fpa_swift_wing` and `fpa_petrel_wing` in `data/hulls/wing_data.csv`. Each costs one carrier bay. The fighter variants use the vanilla `no_weapon_flux` hullmod.
-- The mod ID is `farpoint_aerospace` and the release version is `1.0.0`.
+- The mod ID is `farpoint_aerospace` and the test version is `1.1.0-RC1`.
 
 ## Validation
 
 The station tests reconstructed the sprites from the module PNGs and attachment slots, checked all visible pixels against the approved artwork at combat scale, and checked weapon footprints at rest. All 54 station weapons and nine launch bays were matched to their respective modules. A simulated colony using the installed OrbitalStation class verified the spaceport requirement, variant selection, entity transfer between upgrades, and stability bonuses. These checks do not cover live campaign rendering, combat AI, shield behavior, or fighter recovery.
 
 Static checks covered sprite dimensions, weapon and engine locations, bounds, vanilla weapon and hullmod IDs, slot compatibility, ship OP budgets including wings, bay counts, launch positions, faction lists, fleet roles, and blueprint tags.
+
+The 15 new fits passed a weapon sprite overlap check at rest and while aiming forward within their firing arcs. The test covers the turret bases and gun sprites at those two positions. Live combat is still needed to check the complete turret sweep, missile firing and AI behavior.
 
 All 12 light cruiser fits were checked against the installed vanilla weapon sprites at their resting angles and in the forward firing position. The collision polygons leave the gaps in Osprey's bow and Rift's stern open.
 

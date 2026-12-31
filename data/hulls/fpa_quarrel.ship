@@ -1,0 +1,114 @@
+{
+  "hullName": "Quarrel",
+  "hullId": "fpa_quarrel",
+  "hullSize": "DESTROYER",
+  "spriteName": "graphics/ships/farpoint/fpa_quarrel.png",
+  "style": "HIGH_TECH",
+  "height": 232,
+  "width": 82,
+  "center": [45, 110],
+  "collisionRadius": 121,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 126,
+  "viewOffset": 0,
+  "builtInMods": [
+    "advancedoptics",
+    "fpa_expedition_architecture"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 130,
+      "angle": 0,
+      "locations": [90.1, -14.7]
+    },
+    {
+      "id": "WS 002",
+      "size": "MEDIUM",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 170,
+      "angle": 18,
+      "locations": [4.6, 23]
+    },
+    {
+      "id": "WS 003",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 245,
+      "angle": 73,
+      "locations": [-21.4, 20.8]
+    },
+    {
+      "id": "WS 004",
+      "size": "SMALL",
+      "type": "HYBRID",
+      "mount": "TURRET",
+      "arc": 285,
+      "angle": 170,
+      "locations": [-38.6, 20.3]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-101, 23.6],
+      "length": 34,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-101, 3.9],
+      "length": 34,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-101, -15.9],
+      "length": 34,
+      "width": 13,
+      "angle": 180,
+      "contrailSize": 13,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    118, -13,
+    112, -24,
+    92, -30,
+    -15, -27,
+    -64, -28,
+    -75, -33,
+    -86, -33,
+    -105, -22,
+    -104, -10,
+    -96, -8,
+    -105, -2,
+    -105, 8,
+    -96, 14,
+    -104, 17,
+    -106, 25,
+    -102, 32,
+    -86, 40,
+    -63, 37,
+    -61, 40,
+    -36, 41,
+    -26, 35,
+    8, 39,
+    14, 32,
+    25, 32,
+    46, 19,
+    46, 10,
+    38, 7,
+    38, 1,
+    93, 2,
+    112, -5
+  ]
+}

@@ -5,9 +5,15 @@
     "fpa_caliper_Combat": 2
   },
   "combatMedium": {
-    "fpa_meridian_standard": 4,
-    "fpa_meridian_Combat": 5,
-    "fpa_meridian_Expedition": 2
+    "fpa_pavise_standard": 4,
+    "fpa_pavise_Expedition": 3,
+    "fpa_pavise_Combat": 3,
+    "fpa_shear_standard": 4,
+    "fpa_shear_Expedition": 1,
+    "fpa_shear_Combat": 4,
+    "fpa_quarrel_standard": 3,
+    "fpa_quarrel_Expedition": 2,
+    "fpa_quarrel_Combat": 3
   },
   "combatCapital": {
     "fpa_breakwater_standard": 6,
@@ -15,7 +21,13 @@
     "fpa_breakwater_Expedition": 4,
     "fpa_rampart_standard": 4,
     "fpa_rampart_Expedition": 2,
-    "fpa_rampart_Combat": 4
+    "fpa_rampart_Combat": 4,
+    "fpa_horizon_standard": 2,
+    "fpa_horizon_Expedition": 1,
+    "fpa_horizon_Combat": 1,
+    "fpa_polaris_standard": 2,
+    "fpa_polaris_Expedition": 1,
+    "fpa_polaris_Combat": 1
   },
   "combatLarge": {
     "fpa_osprey_standard": 3,
@@ -32,7 +44,10 @@
     "fpa_cobalt_Combat": 2,
     "fpa_asterion_standard": 4,
     "fpa_asterion_Expedition": 2,
-    "fpa_asterion_Combat": 4
+    "fpa_asterion_Combat": 4,
+    "fpa_meridian_standard": 4,
+    "fpa_meridian_Combat": 5,
+    "fpa_meridian_Expedition": 2
   },
   "tug": {
     "fpa_capstan_standard": 6,

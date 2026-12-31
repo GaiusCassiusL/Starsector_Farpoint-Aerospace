@@ -1,5 +1,12 @@
 # Farpoint Aerospace Changelog
 
+## 1.1.0-RC1 — Combat destroyers and survey battleships
+
+- Added TriOS update checks, direct ZIP downloads and a link to the changelog.
+- Added the Pavise, Shear and Quarrel destroyers and the Horizon and Polaris survey battleships. Each has Standard, Expedition and Combat loadouts.
+- Added the five ships to Independent and Tri-Tachyon fleets and to the appropriate Farpoint blueprint packages.
+- Moved all three Meridian variants from the destroyer pool to the cruiser pool. Its stats and equipment are unchanged.
+
 ## 1.0.0 — First stable release
 
 - Includes 18 ships, two fighter wings, and the Redoubt orbital station with Battlestation and Star Fortress upgrades for Starsector 0.98a-RC8.
