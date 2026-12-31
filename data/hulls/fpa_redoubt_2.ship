@@ -51,8 +51,8 @@
       "size": "MEDIUM",
       "mount": "HARDPOINT",
       "arc": 4,
-      "angle": 90,
-      "locations": [94, 175]
+      "angle": 60,
+      "locations": [99.1, 173.7]
     },
     {
       "id": "WS 004",
@@ -60,8 +60,8 @@
       "size": "MEDIUM",
       "mount": "HARDPOINT",
       "arc": 4,
-      "angle": -90,
-      "locations": [94, -175]
+      "angle": -60,
+      "locations": [100.9, -172.7]
     },
     {
       "id": "WS 005",
