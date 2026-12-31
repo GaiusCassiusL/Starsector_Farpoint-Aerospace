@@ -123,7 +123,7 @@ The remaining small energy mounts on these two ships use Burst PD Lasers or LR P
 - Caliper, Meridian, and Cobalt use `fpa_survey_burst`. Breakwater and Cradle use `fpa_maintenance_field`. Overlapping fields apply the strongest bonus for each effect.
 - The `fpa_exp_bp` tag covers the thirteen subcapital ships and both wings. The `fpa_capital_bp` tag covers Breakwater, Rampart, Foundry, Headwater, and Portage.
 - Swift and Petrel use `fpa_swift_wing` and `fpa_petrel_wing` in `data/hulls/wing_data.csv`. Each costs one carrier bay. The fighter variants use the vanilla `no_weapon_flux` hullmod.
-- The mod ID is `farpoint_aerospace` and the release version is `0.21.28`.
+- The mod ID is `farpoint_aerospace` and the release version is `1.0.0`.
 
 ## Validation
 

@@ -1,5 +1,10 @@
 # Farpoint Aerospace Changelog
 
+## 1.0.0 — First stable release
+
+- Includes 18 ships, two fighter wings, and the Redoubt orbital station with Battlestation and Star Fortress upgrades for Starsector 0.98a-RC8.
+- Adds a fleet preview to the README and updates installation instructions for 1.0.0. Gameplay and balance are unchanged from 0.21.28.
+
 ## 0.21.28 — Redoubt orbital defenses
 
 - Added a colony construction option for the Redoubt Orbital Station and upgrades to Battlestation and Star Fortress.

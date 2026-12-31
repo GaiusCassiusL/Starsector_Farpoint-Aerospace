@@ -1,6 +1,8 @@
 # Farpoint Aerospace
 
-Inspired by the Apogee and other survey vessels, Farpoint Aerospace 0.21.28 adds eighteen ships, two carrier wings, and the Redoubt orbital station to Starsector 0.98a-RC8. All use vanilla weapons. Each mobile ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
+![Farpoint Aerospace ships in formation](docs/farpoint-fleet.png)
+
+Farpoint Aerospace 1.0.0 adds eighteen ships, two fighter wings, and the three-tier Redoubt orbital station to Starsector 0.98a-RC8. Inspired by the Apogee and other survey vessels, the fleet uses vanilla weapons. Each ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
 
 ## Building a Redoubt
 
@@ -12,9 +14,11 @@ At a colony with a working spaceport and no existing orbital station, open the c
 | II · Battlestation | 120 days | 6 | 12 | 2 Swift wings, 1 Petrel wing |
 | III · Star Fortress | 180 days | 9 | 21 | 3 Swift wings, 3 Petrel wings |
 
-Each tier has three separately shielded gun platforms. The two upper tiers add three destructible hangar modules. The Star Fortress also deploys Gargoyle defense drones.
+Each tier has three separately shielded gun platforms. The two upper tiers add three destructible hangar modules. The Star Fortress also deploys Gargoyle defense drones. The table shows the preset loadouts. Starsector may substitute weapons or wings based on the blueprints your faction knows.
 
 For a quick test with Console Commands, open a test colony's market and run `addindustry fpa_orbitalstation` if the colony has no orbital station. Start each upgrade normally and run `fastbuild` to finish construction. This command also completes other active construction at that colony.
+
+## Ships
 
 | Ship | Role | DP | OP | Ship system |
 | --- | --- | ---: | ---: | --- |
@@ -84,7 +88,7 @@ Independents and Tri-Tachyon have access to the ships and wings. The Expedition 
 
 ## Installation and saves
 
-Close Starsector and move any older Farpoint folder out of `Starsector/mods/` before extracting `Farpoint_Aerospace_0.21.28.zip` there. The archive contains its own mod folder. Enable Farpoint Aerospace 0.21.28 in the launcher.
+Close Starsector and move any older Farpoint folder out of `Starsector/mods/` before extracting `Farpoint_Aerospace_1.0.0.zip` there. The archive contains its own mod folder. Enable Farpoint Aerospace 1.0.0 in the launcher.
 
 If you download the source from GitHub, place the folder containing `mod_info.json` directly inside `Starsector/mods/`. The Java sources load in the game without a separate build step.
 
