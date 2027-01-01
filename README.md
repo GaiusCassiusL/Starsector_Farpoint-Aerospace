@@ -2,7 +2,7 @@
 
 ![Farpoint Aerospace ships in formation](docs/farpoint-fleet.png)
 
-Farpoint Aerospace 1.1.0-RC1 adds 23 ships, two fighter wings, and the three-tier Redoubt orbital station to Starsector 0.98a-RC8. Inspired by the Apogee and other survey vessels, the fleet uses vanilla weapons. Each ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
+Farpoint Aerospace 1.1.0 adds 23 ships, two fighter wings, and the three-tier Redoubt orbital station to Starsector 0.98a-RC8. Inspired by the Apogee and other survey vessels, the fleet uses vanilla weapons. Each ship has Standard, Expedition, and Combat loadouts and carries Farpoint Expedition Architecture to reduce fuel use, monthly maintenance, and sensor profile.
 
 ## Testing the five new ships
 
@@ -113,7 +113,7 @@ Independents and Tri-Tachyon have access to the ships and wings. The Expedition 
 
 ## Installation and saves
 
-Close Starsector and move any older Farpoint folder out of `Starsector/mods/`. Extract `Farpoint_Aerospace_1.1.0-RC1.zip` into `Starsector/mods/`. Check that the manifest is at `Starsector/mods/Farpoint_Aerospace_1.1.0-RC1/mod_info.json`, then enable Farpoint Aerospace 1.1.0-RC1 in the launcher.
+Download [Farpoint_Aerospace_1.1.0.zip](https://github.com/GaiusCassiusL/Starsector_Farpoint-Aerospace/releases/download/v1.1.0/Farpoint_Aerospace_1.1.0.zip). Close Starsector and move any older Farpoint folder out of `Starsector/mods/`. Extract the ZIP into `Starsector/mods/`. Check that the manifest is at `Starsector/mods/Farpoint_Aerospace_1.1.0/mod_info.json`, then enable Farpoint Aerospace 1.1.0 in the launcher.
 
 If you download the source from GitHub, place the folder containing `mod_info.json` directly inside `Starsector/mods/`. The Java sources load in the game without a separate build step.
 

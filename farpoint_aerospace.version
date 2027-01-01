@@ -3,7 +3,7 @@
   "modVersion": {
     "major": 1,
     "minor": 1,
-    "patch": "0-RC1"
+    "patch": 0
   },
   "masterVersionFile": "https://raw.githubusercontent.com/GaiusCassiusL/Starsector_Farpoint-Aerospace/main/farpoint_aerospace.version",
   "directDownloadURL": "https://github.com/GaiusCassiusL/Starsector_Farpoint-Aerospace/archive/refs/heads/main.zip",

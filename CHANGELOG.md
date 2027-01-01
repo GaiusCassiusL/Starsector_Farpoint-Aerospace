@@ -1,6 +1,11 @@
 # Farpoint Aerospace Changelog
 
-## 1.1.0-RC1 — Combat destroyers and survey battleships
+## 1.1.0 — Combat destroyers and survey battleships
+
+- Promoted the release candidate to stable and added the Farpoint navigation star icon for TriOS.
+- Aligned the Starsector version display, TriOS update metadata and release ZIP with version 1.1.0. Ship stats and loadouts are unchanged from 1.1.0-RC1.
+
+## 1.1.0-RC1 — Release candidate
 
 - Added TriOS update checks, direct ZIP downloads and a link to the changelog.
 - Added the Pavise, Shear and Quarrel destroyers and the Horizon and Polaris survey battleships. Each has Standard, Expedition and Combat loadouts.

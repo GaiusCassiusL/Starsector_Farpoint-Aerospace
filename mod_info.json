@@ -2,7 +2,7 @@
   "id": "farpoint_aerospace",
   "name": "Farpoint Aerospace",
   "author": "Matt",
-  "version": "1.1.0-RC1",
-  "description": "Twenty-three ships, two fighter wings and the three-tier Redoubt orbital station. This test build adds the Pavise, Shear and Quarrel destroyers and the Horizon and Polaris survey battleships. All armaments use vanilla weapons.",
+  "version": "1.1.0",
+  "description": "Farpoint Aerospace builds ships for deep-space exploration and convoy defense. Its 23 ships include the Pavise, Shear and Quarrel destroyers and the Horizon and Polaris survey battleships. The mod also adds two fighter wings and the three-tier Redoubt orbital station. All armaments use vanilla weapons.",
   "gameVersion": "0.98a-RC8"
 }
